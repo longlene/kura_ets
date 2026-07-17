@@ -112,5 +112,5 @@ Guides in `docs/`:
 
 Looking for caching? That is application policy, not backend
 capability — see the sibling library
-[kura_cache](https://github.com/Taure/kura_cache) (keyed memoization
+[kura_cache](https://github.com/longlene/kura_cache) (keyed memoization
 with TTL, schema-keyed row cache, cluster invalidation hook).
