@@ -1,6 +1,6 @@
 {application, kura_ets, [
     {description, "ETS backend for kura"},
-    {vsn, "git"},
+    {vsn, "0.0.1"},
     {registered, []},
     {applications, [
         kernel,
